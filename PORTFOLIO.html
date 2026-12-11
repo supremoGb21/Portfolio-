@@ -945,7 +945,7 @@
       }
     }
 
-    /* ===== SDE 7TH BIRTHDAY SECTION (NEW) ===== */
+    /* ===== SDE 1ST CLIENT SECTION (RENAMED FROM 7TH BIRTHDAY) ===== */
     .birthday-section {
       padding-block: var(--space-16);
       background: linear-gradient(145deg, var(--color-bg) 0%, var(--color-accent-soft) 100%);
@@ -1101,7 +1101,7 @@
       <nav class="nav-links" aria-label="Primary">
         <a href="#hero" class="active">Home</a>
         <a href="#work">Work</a>
-        <a href="#sde-birthday">SDE 7th Birthday</a>
+        <a href="#sde-birthday">SDE 1st Client</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -1131,7 +1131,7 @@
       <nav aria-label="Mobile">
         <a href="#hero">Home</a>
         <a href="#work">Work</a>
-        <a href="#sde-birthday">SDE 7th Birthday</a>
+        <a href="#sde-birthday">SDE 1st Client</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -1206,40 +1206,41 @@
       </div>
     </section>
 
-    <!-- ===== SDE 7TH BIRTHDAY SECTION (NEW) ===== -->
+    <!-- ===== SDE 1ST CLIENT SECTION (RENAMED) ===== -->
     <section class="birthday-section" id="sde-birthday">
       <div class="container">
         <div class="section-header" style="margin-bottom: var(--space-10);">
-          <span class="section-eyebrow">Special Event</span>
-          <h2 class="section-title">SDE 7th Birthday</h2>
-          <p class="section-subtitle">A celebration edit commemorating seven years of SDE — memories, milestones, and the people who made it happen.</p>
+          <span class="section-eyebrow">First Client Milestone</span>
+          <h2 class="section-title">SDE's 1st Client</h2>
+          <p class="section-subtitle">A celebration of the very first client who trusted SDE — where it all began.</p>
         </div>
 
         <div class="birthday-grid">
           <div class="birthday-content">
             <span class="birthday-badge">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-              7 Years of SDE
+              The First Milestone
             </span>
-            <h3 class="birthday-title">Celebrating <em>7 incredible years</em> of SDE</h3>
+            <h3 class="birthday-title">Celebrating SDE's <em>1st Client</em></h3>
             <p class="birthday-desc">
-              From humble beginnings to a thriving community — this special anniversary edit captures the highlights, 
-              the laughter, and the unforgettable moments that define SDE. A heartfelt tribute to everyone who's been part of the journey.
+              Every journey starts with a first step — and SDE's was this client. This special edit captures the 
+              excitement, gratitude, and unforgettable moments of that very first partnership. 
+              A heartfelt thank you to the one who believed in SDE from the start.
             </p>
             <div class="birthday-meta">
               <span class="birthday-meta-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                Anniversary Edition
+                First Client Edit
               </span>
               <span class="birthday-meta-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                Highlight Reel
+                Milestone Reel
               </span>
             </div>
-            <!-- Watch button — now fully functional with your YouTube link -->
+            <!-- Watch button — fully functional with your YouTube link -->
             <div style="margin-top: var(--space-2);">
               <a href="#" class="btn btn-primary" id="birthdayWatchBtn">
-                ▶ Watch the Birthday Edit
+                ▶ Watch the First Client Edit
               </a>
             </div>
           </div>
@@ -1477,7 +1478,7 @@
     ];
 
     // ============================================================
-    // ⭐ CONFIG: SDE 7TH BIRTHDAY YOUTUBE LINK (ADDED YOUR LINK)
+    // ⭐ CONFIG: SDE 1ST CLIENT YOUTUBE LINK
     // ============================================================
     const SDE_BIRTHDAY_VIDEO_URL = "https://youtu.be/KTLMY9j_oD0";
 
@@ -1727,14 +1728,14 @@
         });
       }
 
-      // ----- SDE Birthday video initialisation (UPDATED with your link) -----
+      // ----- SDE 1st Client video initialisation -----
       function initBirthdayVideo() {
         const card = document.getElementById("birthdayVideoCard");
         const watchBtn = document.getElementById("birthdayWatchBtn");
         if (!card) return;
 
         const videoId = parseYouTubeId(SDE_BIRTHDAY_VIDEO_URL);
-        console.log("SDE Birthday video ID:", videoId);
+        console.log("SDE 1st Client video ID:", videoId);
 
         if (!videoId) {
           console.warn("Could not parse YouTube ID from SDE_BIRTHDAY_VIDEO_URL:", SDE_BIRTHDAY_VIDEO_URL);
@@ -1746,12 +1747,11 @@
 
         const thumbImg = document.createElement("img");
         thumbImg.src = "https://img.youtube.com/vi/" + videoId + "/maxresdefault.jpg";
-        thumbImg.alt = "SDE 7th Birthday video thumbnail";
+        thumbImg.alt = "SDE 1st Client video thumbnail";
         thumbImg.style.width = "100%";
         thumbImg.style.height = "100%";
         thumbImg.style.objectFit = "cover";
         thumbImg.style.display = "block";
-        // Fallback to hqdefault if maxresdefault doesn't exist
         thumbImg.onerror = function () {
           this.onerror = null;
           this.src = "https://img.youtube.com/vi/" + videoId + "/hqdefault.jpg";
@@ -1764,12 +1764,10 @@
         card.appendChild(thumbImg);
         card.appendChild(overlay);
 
-        // Card click opens the modal
         card.addEventListener("click", function () {
           openVideoModal(videoId);
         });
 
-        // Watch button also opens the modal
         if (watchBtn) {
           watchBtn.style.pointerEvents = "auto";
           watchBtn.style.opacity = "1";
@@ -1978,7 +1976,7 @@
         initMobileDrawer();
         initNavHighlight();
         buildProjects();
-        initBirthdayVideo();   // ⭐ SDE Birthday with your link
+        initBirthdayVideo();   // SDE 1st Client with your link
         initCopyEmail();
         initContactForm();
         initSkillBars();
